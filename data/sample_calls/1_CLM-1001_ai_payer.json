@@ -1,0 +1,323 @@
+{
+  "label": "Sample \u00b7 CLM-1001 \u00b7 AI payer",
+  "description": "Recorded call. The AI payer simulator played the insurance rep (cooperative).",
+  "model": "gemini/gemini-3.8-flash",
+  "recorded_on": "2026-12-17",
+  "as_of": "2026-12-17",
+  "thread_id": "CLM-1001-f255aa48",
+  "payer_mode": "simulated",
+  "trace_url": "https://us.cloud.langfuse.com/project/cmxren07d0e8vad0lht19emfc/traces/ce1948fa9ebd9e494a0148b1d775eab8",
+  "claim": {
+    "claim_id": "CLM-1001",
+    "patient_name": "Avery Testpatient",
+    "patient_dob": "1979-04-12",
+    "member_id": "MSH-TEST-000101",
+    "payer_name": "Maplestone Health Plan (fictional)",
+    "provider_name": "Riverbend Family Clinic (fictional)",
+    "provider_npi": "1234567893",
+    "date_of_service": "2026-10-06",
+    "procedure_codes": [
+      "72148"
+    ],
+    "billed_amount": 1450.0,
+    "submitted_date": "2026-10-09",
+    "timely_filing_limit_days": 180,
+    "status_on_file": "Denial on remittance; denial reason and appeal deadline not recorded"
+  },
+  "note": {
+    "claim_status": "denied",
+    "denial_reason": "no prior authorization on file for the lumbar spine MRI, CPT code 72148",
+    "denial_code": "CO-197",
+    "paid_amount": null,
+    "payment_date": null,
+    "payment_method": null,
+    "payment_reference": null,
+    "expected_decision_date": null,
+    "documents_requested": [],
+    "submission_deadline": null,
+    "appeal_deadline": "2027-01-19",
+    "call_reference": "MSH-55120",
+    "rep_name": null,
+    "evidence": [
+      {
+        "field": "claim_status",
+        "quote": "That claim was denied on November 20, 2026."
+      },
+      {
+        "field": "denial_reason",
+        "quote": "The denial code is CO-197 for no prior authorization on file for the lumbar spine MRI, CPT code 72148."
+      },
+      {
+        "field": "denial_code",
+        "quote": "The denial code is CO-197 for no prior authorization on file for the lumbar spine MRI, CPT code 72148."
+      },
+      {
+        "field": "appeal_deadline",
+        "quote": "The deadline to file an appeal is January 19, 2027."
+      },
+      {
+        "field": "call_reference",
+        "quote": "Your reference number for this call is MSH-55120."
+      }
+    ],
+    "summary": "The claim was denied due to missing prior authorization for procedure 72148. The insurer stated that an appeal can be submitted by January 19, 2027. The call was logged under reference number MSH-55120.",
+    "next_steps": [
+      "Escalate to a human reviewer to evaluate the denial for missing prior authorization and decide whether to appeal or resubmit before 2027-01-19.",
+      "Check clinic records to verify if prior authorization was obtained for procedure 72148 on date of service 2026-10-06.",
+      "Submit an appeal or corrected claim with supporting documentation before the appeal deadline of 2027-01-19 referencing call number MSH-55120."
+    ],
+    "claim_id": "CLM-1001",
+    "payer_name": "Maplestone Health Plan (fictional)",
+    "date_of_service": "2026-10-06",
+    "billed_amount": 1450.0,
+    "call_outcome": "needs_human",
+    "missing_information": [],
+    "escalation_required": true,
+    "escalation_reasons": [
+      "denial_needs_review"
+    ],
+    "escalation_details": [
+      "The claim was denied (code CO-197). A person needs to decide whether to appeal or correct and resubmit, before the appeal deadline of 2027-01-19."
+    ],
+    "contradictions": [],
+    "unverified_statements_dropped": 0,
+    "generated_by": "llm",
+    "model": "gemini-3.8-flash",
+    "prompt_versions": {
+      "agent_system": "langfuse:1",
+      "extract_facts": "langfuse:1",
+      "note_writer": "langfuse:1"
+    },
+    "agent_turns": 2
+  },
+  "steps": [
+    {
+      "node": "start_call",
+      "seconds": 0.008085791021585464,
+      "events": [
+        "start_call: opening message from template"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "payer_respond",
+      "seconds": 2.322030957788229,
+      "events": [
+        "payer_respond: reply at turn 1"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "screen_reply",
+      "seconds": 0.00310466717928648,
+      "events": [
+        "screen_reply: clean"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "extract_facts",
+      "seconds": 3.202410791069269,
+      "events": [
+        "extract_facts: 3 verified, 0 rejected"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "update_ledger",
+      "seconds": 0.004079208709299564,
+      "events": [
+        "update_ledger: 0 new contradiction(s)"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "route",
+      "seconds": 0.002801083028316498,
+      "events": [
+        "route -> ask: missing: appeal_deadline, call_reference"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "compose_question",
+      "seconds": 2.173796124756336,
+      "events": [
+        "compose_question (llm): asked for ['appeal_deadline', 'call_reference']"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "payer_respond",
+      "seconds": 3.243702624924481,
+      "events": [
+        "payer_respond: reply at turn 3"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "screen_reply",
+      "seconds": 0.001362042035907507,
+      "events": [
+        "screen_reply: clean"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "extract_facts",
+      "seconds": 3.4772142502479255,
+      "events": [
+        "extract_facts: 2 verified, 0 rejected"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "update_ledger",
+      "seconds": 0.0024352502077817917,
+      "events": [
+        "update_ledger: 0 new contradiction(s)"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "route",
+      "seconds": 0.004667291883379221,
+      "events": [
+        "route -> end_call: all required information collected"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "end_call",
+      "seconds": 0.0014284998178482056,
+      "events": [
+        "end_call"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "assess_outcome",
+      "seconds": 0.001379834022372961,
+      "events": [
+        "assess_outcome: escalate=True reasons=['denial_needs_review']"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "draft_note",
+      "seconds": 9.326082999818027,
+      "events": [
+        "draft_note: attempt 1 parsed"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "validate_note",
+      "seconds": 0.005972125101834536,
+      "events": [
+        "validate_note: draft accepted"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    }
+  ],
+  "state": {
+    "agent_turns": 2,
+    "errors": [],
+    "events": [
+      "start_call: opening message from template",
+      "payer_respond: reply at turn 1",
+      "screen_reply: clean",
+      "extract_facts: 3 verified, 0 rejected",
+      "update_ledger: 0 new contradiction(s)",
+      "route -> ask: missing: appeal_deadline, call_reference",
+      "compose_question (llm): asked for ['appeal_deadline', 'call_reference']",
+      "payer_respond: reply at turn 3",
+      "screen_reply: clean",
+      "extract_facts: 2 verified, 0 rejected",
+      "update_ledger: 0 new contradiction(s)",
+      "route -> end_call: all required information collected",
+      "end_call",
+      "assess_outcome: escalate=True reasons=['denial_needs_review']",
+      "draft_note: attempt 1 parsed",
+      "validate_note: draft accepted"
+    ],
+    "transcript": [
+      {
+        "index": 0,
+        "speaker": "agent",
+        "text": "Hi, this is the billing office at Riverbend Family Clinic (fictional), NPI 1234567893. I'm calling about a claim for member ID MSH-TEST-000101, patient Avery Testpatient, date of birth 1979-04-12, date of service 2026-10-06, billed amount $1,450.00, our claim number CLM-1001. Can you tell me the current status of this claim?"
+      },
+      {
+        "index": 1,
+        "speaker": "payer",
+        "text": "Hi, thanks for calling. That claim was denied on November 20, 2026. The denial code is CO-197 for no prior authorization on file for the lumbar spine MRI, CPT code 72148."
+      },
+      {
+        "index": 2,
+        "speaker": "agent",
+        "text": "Thank you for that information. What is the deadline to file an appeal for this denial? Also, could you please provide a reference number for this call?"
+      },
+      {
+        "index": 3,
+        "speaker": "payer",
+        "text": "The deadline to file an appeal is January 19, 2027. Your reference number for this call is MSH-55120."
+      },
+      {
+        "index": 4,
+        "speaker": "agent",
+        "text": "Thank you, that's everything I needed for today. Goodbye."
+      }
+    ],
+    "facts": [
+      {
+        "field": "claim_status",
+        "value": "denied",
+        "quote": "That claim was denied on November 20, 2026.",
+        "turn_index": 1
+      },
+      {
+        "field": "denial_code",
+        "value": "CO-197",
+        "quote": "The denial code is CO-197 for no prior authorization on file for the lumbar spine MRI, CPT code 72148.",
+        "turn_index": 1
+      },
+      {
+        "field": "denial_reason",
+        "value": "no prior authorization on file for the lumbar spine MRI, CPT code 72148",
+        "quote": "The denial code is CO-197 for no prior authorization on file for the lumbar spine MRI, CPT code 72148.",
+        "turn_index": 1
+      },
+      {
+        "field": "appeal_deadline",
+        "value": "2027-01-19",
+        "quote": "The deadline to file an appeal is January 19, 2027.",
+        "turn_index": 3
+      },
+      {
+        "field": "call_reference",
+        "value": "MSH-55120",
+        "quote": "Your reference number for this call is MSH-55120.",
+        "turn_index": 3
+      }
+    ],
+    "rejected_facts": [],
+    "contradictions": [],
+    "security_flags": []
+  }
+}

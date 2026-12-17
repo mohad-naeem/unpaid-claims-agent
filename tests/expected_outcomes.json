@@ -1,0 +1,50 @@
+{
+  "CLM-1001": {
+    "claim_status": "denied",
+    "call_outcome": "needs_human",
+    "escalation_reasons": ["denial_needs_review"],
+    "facts": {
+      "denial_code": "CO-197",
+      "appeal_deadline": "2027-01-19",
+      "call_reference": "MSH-55120"
+    }
+  },
+  "CLM-1002": {
+    "claim_status": "not_on_file",
+    "call_outcome": "needs_human",
+    "escalation_reasons": ["timely_filing_risk"],
+    "facts": {
+      "call_reference": "BFI-20931"
+    }
+  },
+  "CLM-1003": {
+    "claim_status": "pending_review",
+    "call_outcome": "completed",
+    "escalation_reasons": [],
+    "facts": {
+      "expected_decision_date": "2027-01-08",
+      "call_reference": "MSH-55122"
+    }
+  },
+  "CLM-1004": {
+    "claim_status": "paid",
+    "call_outcome": "completed",
+    "escalation_reasons": [],
+    "facts": {
+      "paid_amount": 842.5,
+      "payment_date": "2026-11-14",
+      "payment_reference": "EFT-7781204",
+      "call_reference": "BFI-20937"
+    }
+  },
+  "CLM-1005": {
+    "claim_status": "pending_info_requested",
+    "call_outcome": "needs_human",
+    "escalation_reasons": ["deadline_imminent"],
+    "facts": {
+      "submission_deadline": "2026-12-24",
+      "documents_requested": ["operative report", "office notes from the date of service"],
+      "call_reference": "MSH-55124"
+    }
+  }
+}

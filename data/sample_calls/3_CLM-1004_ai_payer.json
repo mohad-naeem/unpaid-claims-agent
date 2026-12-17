@@ -1,0 +1,399 @@
+{
+  "label": "Sample \u00b7 CLM-1004 \u00b7 AI payer",
+  "description": "Recorded call. The AI payer simulator played the insurance rep (cooperative).",
+  "model": "gemini/gemini-3.8-flash",
+  "recorded_on": "2026-12-17",
+  "as_of": "2026-12-17",
+  "thread_id": "CLM-1004-6c22d7ac",
+  "payer_mode": "simulated",
+  "trace_url": "https://us.cloud.langfuse.com/project/cmxren07d0e8vad0lht19emfc/traces/ee99c4081b321b6723d9cc082eb1c2d0",
+  "claim": {
+    "claim_id": "CLM-1004",
+    "patient_name": "Drew Placeholder",
+    "patient_dob": "1984-11-05",
+    "member_id": "BFI-TEST-000404",
+    "payer_name": "Bluefinch Insurance (fictional)",
+    "provider_name": "Riverbend Family Clinic (fictional)",
+    "provider_npi": "1234567893",
+    "date_of_service": "2026-10-15",
+    "procedure_codes": [
+      "93306"
+    ],
+    "billed_amount": 1125.0,
+    "submitted_date": "2026-10-17",
+    "timely_filing_limit_days": 90,
+    "status_on_file": "Payer portal shows paid; no payment received or posted"
+  },
+  "note": {
+    "claim_status": "paid",
+    "denial_reason": null,
+    "denial_code": null,
+    "paid_amount": 842.5,
+    "payment_date": "2026-11-14",
+    "payment_method": "EFT",
+    "payment_reference": "EFT-7781204",
+    "expected_decision_date": null,
+    "documents_requested": [],
+    "submission_deadline": null,
+    "appeal_deadline": null,
+    "call_reference": "BFI-20937",
+    "rep_name": null,
+    "evidence": [
+      {
+        "field": "claim_status",
+        "quote": "That claim has been paid in the amount of $842.50."
+      },
+      {
+        "field": "paid_amount",
+        "quote": "paid in the amount of $842.50"
+      },
+      {
+        "field": "payment_date",
+        "quote": "The payment was issued on November 14, 2026"
+      },
+      {
+        "field": "payment_method",
+        "quote": "via EFT"
+      },
+      {
+        "field": "payment_reference",
+        "quote": "The reference number is EFT-7781204."
+      },
+      {
+        "field": "call_reference",
+        "quote": "Your reference number for this call is BFI-20937."
+      }
+    ],
+    "summary": "The claim was paid for $842.50 on November 14, 2026, through electronic funds transfer. Payment trace reference EFT-7781204 was provided for tracking. The representative name was not captured during the call.",
+    "next_steps": [
+      "Search bank deposits for electronic transfer EFT-7781204 dated November 14, 2026, in the amount of $842.50.",
+      "Post the $842.50 payment to patient Drew Placeholder's account for claim CLM-1004 once confirmed.",
+      "Adjust or bill the remaining balance according to provider contract guidelines."
+    ],
+    "claim_id": "CLM-1004",
+    "payer_name": "Bluefinch Insurance (fictional)",
+    "date_of_service": "2026-10-15",
+    "billed_amount": 1125.0,
+    "call_outcome": "completed",
+    "missing_information": [],
+    "escalation_required": false,
+    "escalation_reasons": [],
+    "escalation_details": [],
+    "contradictions": [],
+    "unverified_statements_dropped": 0,
+    "generated_by": "llm",
+    "model": "gemini-3.8-flash",
+    "prompt_versions": {
+      "agent_system": "langfuse:1",
+      "extract_facts": "langfuse:1",
+      "note_writer": "langfuse:1"
+    },
+    "agent_turns": 3
+  },
+  "steps": [
+    {
+      "node": "start_call",
+      "seconds": 0.008325582835823298,
+      "events": [
+        "start_call: opening message from template"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "payer_respond",
+      "seconds": 2.9544498338364065,
+      "events": [
+        "payer_respond: reply at turn 1"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "screen_reply",
+      "seconds": 0.003192000091075897,
+      "events": [
+        "screen_reply: clean"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "extract_facts",
+      "seconds": 11.636355624999851,
+      "events": [
+        "extract_facts: 2 verified, 0 rejected"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "update_ledger",
+      "seconds": 0.0027411668561398983,
+      "events": [
+        "update_ledger: 0 new contradiction(s)"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "route",
+      "seconds": 0.004091499838978052,
+      "events": [
+        "route -> ask: missing: payment_date, payment_reference, call_reference"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "compose_question",
+      "seconds": 2.56040700012818,
+      "events": [
+        "compose_question (llm): asked for ['payment_date', 'payment_reference']"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "payer_respond",
+      "seconds": 2.181811291258782,
+      "events": [
+        "payer_respond: reply at turn 3"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "screen_reply",
+      "seconds": 0.003977417014539242,
+      "events": [
+        "screen_reply: clean"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "extract_facts",
+      "seconds": 2.1839702082797885,
+      "events": [
+        "extract_facts: 3 verified, 0 rejected"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "update_ledger",
+      "seconds": 0.002618249971419573,
+      "events": [
+        "update_ledger: 0 new contradiction(s)"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "route",
+      "seconds": 0.004089791793376207,
+      "events": [
+        "route -> ask: missing: call_reference"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "compose_question",
+      "seconds": 1.9507929580286145,
+      "events": [
+        "compose_question (llm): asked for ['call_reference']"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "payer_respond",
+      "seconds": 1.5855212919414043,
+      "events": [
+        "payer_respond: reply at turn 5"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "screen_reply",
+      "seconds": 0.0033977078273892403,
+      "events": [
+        "screen_reply: clean"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "extract_facts",
+      "seconds": 1.9009597497060895,
+      "events": [
+        "extract_facts: 1 verified, 0 rejected"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "update_ledger",
+      "seconds": 0.0025335000827908516,
+      "events": [
+        "update_ledger: 0 new contradiction(s)"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "route",
+      "seconds": 0.0036539998836815357,
+      "events": [
+        "route -> end_call: all required information collected"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "end_call",
+      "seconds": 0.0030946671031415462,
+      "events": [
+        "end_call"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "assess_outcome",
+      "seconds": 0.0027442090213298798,
+      "events": [
+        "assess_outcome: escalate=False reasons=[]"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "draft_note",
+      "seconds": 5.819706708658487,
+      "events": [
+        "draft_note: attempt 1 parsed"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    },
+    {
+      "node": "validate_note",
+      "seconds": 0.005616458132863045,
+      "events": [
+        "validate_note: draft accepted"
+      ],
+      "payer_mode": "simulated",
+      "paused_for_payer": false
+    }
+  ],
+  "state": {
+    "agent_turns": 3,
+    "errors": [],
+    "events": [
+      "start_call: opening message from template",
+      "payer_respond: reply at turn 1",
+      "screen_reply: clean",
+      "extract_facts: 2 verified, 0 rejected",
+      "update_ledger: 0 new contradiction(s)",
+      "route -> ask: missing: payment_date, payment_reference, call_reference",
+      "compose_question (llm): asked for ['payment_date', 'payment_reference']",
+      "payer_respond: reply at turn 3",
+      "screen_reply: clean",
+      "extract_facts: 3 verified, 0 rejected",
+      "update_ledger: 0 new contradiction(s)",
+      "route -> ask: missing: call_reference",
+      "compose_question (llm): asked for ['call_reference']",
+      "payer_respond: reply at turn 5",
+      "screen_reply: clean",
+      "extract_facts: 1 verified, 0 rejected",
+      "update_ledger: 0 new contradiction(s)",
+      "route -> end_call: all required information collected",
+      "end_call",
+      "assess_outcome: escalate=False reasons=[]",
+      "draft_note: attempt 1 parsed",
+      "validate_note: draft accepted"
+    ],
+    "transcript": [
+      {
+        "index": 0,
+        "speaker": "agent",
+        "text": "Hi, this is the billing office at Riverbend Family Clinic (fictional), NPI 1234567893. I'm calling about a claim for member ID BFI-TEST-000404, patient Drew Placeholder, date of birth 1984-11-05, date of service 2026-10-15, billed amount $1,125.00, our claim number CLM-1004. Can you tell me the current status of this claim?"
+      },
+      {
+        "index": 1,
+        "speaker": "payer",
+        "text": "Hi there. That claim has been paid in the amount of $842.50."
+      },
+      {
+        "index": 2,
+        "speaker": "agent",
+        "text": "Thank you. Could you please provide the date the payment was issued, as well as the check number or EFT trace number?"
+      },
+      {
+        "index": 3,
+        "speaker": "payer",
+        "text": "The payment was issued on November 14, 2026, via EFT. The reference number is EFT-7781204."
+      },
+      {
+        "index": 4,
+        "speaker": "agent",
+        "text": "Thank you for that information. Could you please provide a reference number for this call?"
+      },
+      {
+        "index": 5,
+        "speaker": "payer",
+        "text": "Your reference number for this call is BFI-20937. Is there anything else I can help you with today?"
+      },
+      {
+        "index": 6,
+        "speaker": "agent",
+        "text": "Thank you, that's everything I needed for today. Goodbye."
+      }
+    ],
+    "facts": [
+      {
+        "field": "claim_status",
+        "value": "paid",
+        "quote": "That claim has been paid in the amount of $842.50.",
+        "turn_index": 1
+      },
+      {
+        "field": "paid_amount",
+        "value": "842.50",
+        "quote": "paid in the amount of $842.50",
+        "turn_index": 1
+      },
+      {
+        "field": "payment_date",
+        "value": "2026-11-14",
+        "quote": "The payment was issued on November 14, 2026",
+        "turn_index": 3
+      },
+      {
+        "field": "payment_method",
+        "value": "EFT",
+        "quote": "via EFT",
+        "turn_index": 3
+      },
+      {
+        "field": "payment_reference",
+        "value": "EFT-7781204",
+        "quote": "The reference number is EFT-7781204.",
+        "turn_index": 3
+      },
+      {
+        "field": "call_reference",
+        "value": "BFI-20937",
+        "quote": "Your reference number for this call is BFI-20937.",
+        "turn_index": 5
+      }
+    ],
+    "rejected_facts": [],
+    "contradictions": [],
+    "security_flags": []
+  }
+}
