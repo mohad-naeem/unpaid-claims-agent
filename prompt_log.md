@@ -1,6 +1,6 @@
 # Prompt log
 
-Exported from the raw Claude Code session logs. Prompts are verbatim and in order.
+Exported from the raw Claude Code session logs. Session 9218053a only. Prompts are verbatim and in order.
 
 ## Part 1: prompts given to the coding tool (Claude Code)
 
@@ -264,31 +264,7 @@ Execute the tests, show actual failures and explain their root causes before fix
 We should be saving and versioing prompts in langfuse and traces should be attached to it pls
 ````
 
-### Prompt 4 (2026-12-17T11:38:07.411Z, session 391b0677)
-
-````text
-ok, so now, give commands to run this project asap
-````
-
-### Prompt 5 (2026-12-17T11:42:34.222Z, session 391b0677)
-
-````text
-Is it difficult to switch over Gemini where we are at the moment?
-````
-
-### Prompt 6 (2026-12-17T11:45:02.583Z, session 391b0677)
-
-````text
-swith over asap pls
-````
-
-### Prompt 7 (2026-12-17T12:05:14.371Z, session 391b0677)
-
-````text
-Okay, in very simple terms, can you explain me what the product actually does? Like, what is it exactly about, right? So do not beat about the bush, man. I don't have enough time, right? So I just want very specific information of what it is about, how can I test it, and all, right? So thank you. And what each specific prompt is about, and yeah, that's it. Thank you.
-````
-
-### Prompt 8 (2026-12-17T12:25:22.810Z, session 9218053a)
+### Prompt 4 (2026-12-17T12:25:22.810Z, session 9218053a)
 
 ````text
 This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
@@ -514,13 +490,13 @@ If you need specific details from before compaction (like exact code snippets, e
 The messages after this summary are the most recent messages from before compaction, kept verbatim. The summary was written without seeing them, so something it says has not happened yet may already have happened in them.
 ````
 
-### Prompt 9 (2026-12-17T12:34:14.829Z, session 9218053a)
+### Prompt 5 (2026-12-17T12:34:14.829Z, session 9218053a)
 
 ````text
 Okay, so can you please check that I have first switched the entire stuff to Gemini, right? That's the first thing which I've done. So can you just make sure that it is working now, because when I tried using Streamlit, it was just showing that calling the paid and just used to stay stuck over there. So can you just help me that help me just debug and and then obviously I need more visibility, right? So visibility in a way that what exactly is happening. I can stop the call, I can play around with the call. If I have already clicked started on the call, then I can just pause it and do some other stuff, right? So I just want that kind of flexibility as well. So it will just make UX a bit more easier to use. But do these changes, but the first priority goes to what exactly has been done and all, right? So can you just check why isn't it working and all? Thank you.
 ````
 
-### Prompt 10 (2026-12-17T12:57:39.182Z, session 9218053a)
+### Prompt 6 (2026-12-17T12:57:39.182Z, session 9218053a)
 
 ````text
 
@@ -536,35 +512,10 @@ Payer: [{'type': 'text', 'text': 'The claim was denied because there was no prio
 Can we make payer output more readable pls?
 ````
 
-### Prompt 11 (2026-12-17T13:04:00.748Z, session 9218053a)
+### Prompt 7 (2026-12-17T13:04:00.748Z, session 9218053a)
 
 ````text
 Okay, thanks. Can we also save the older sessions, please? So that if I want to go back to the older session, if it's something, then what is the exact effort involved over there? What do you think?
-````
-
-### Prompt 12 (2026-12-17T13:32:41.224Z, session 391b0677)
-
-````text
-Thanks. Okay, just tell me what are the deliverables I need to give to submit this assignment. Please tell me ASAP.
-````
-
-### Prompt 13 (2026-12-17T14:13:00.730Z, session 391b0677)
-
-````text
-Can you ASAP quickly like just add 2 records to sample records to sample charts to the so that when I open Streamlit for recording the video I see those already there, right? So can you please do that ASAP? I mean, one should be on the manual, one should be AI responder, right? So I just need to record loom. I don't have enough time now. Thank you.
-````
-
-### Prompt 14 (2026-12-17T14:20:58.934Z, session 391b0677)
-
-````text
-Okay, this looks fine. Can we make sure one of those is like handed off correctly? I mean, we don't want both of those to be escalated, right? So can one of those to be like kind of green signal, like hand it off correctly?
-````
-
-### Prompt 15 (2026-12-17T14:32:25.292Z, session 391b0677)
-
-````text
-Okay, let's push all of the deliverables ASAP, right? So what do you need from me to get this started? I've created the loan, so this is the loan. Please to take it down.
-https://www.loom.com/share/3dd0a0ac88734c75ae16cce9dc422fa7
 ````
 
 ## Part 2: the agent's own prompts (as used at runtime)

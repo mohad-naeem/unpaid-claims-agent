@@ -8,6 +8,7 @@ are left out, because you did not type them. Use --all-blocks to include those t
 
     .venv/bin/python scripts/export_prompt_log.py            # writes prompt_log.md
     .venv/bin/python scripts/export_prompt_log.py out.md --all-blocks
+    .venv/bin/python scripts/export_prompt_log.py --session 9218053a   # one session only (id prefix)
 """
 
 from __future__ import annotations
@@ -67,10 +68,14 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("output", nargs="?", default=str(ROOT / "prompt_log.md"))
     parser.add_argument("--all-blocks", action="store_true")
+    parser.add_argument("--session", action="append", default=[], help="keep only sessions whose id starts with this")
     args = parser.parse_args()
 
     prompts = user_prompts(args.all_blocks)
-    out = ["# Prompt log", "", "Exported from the raw Claude Code session logs. Prompts are verbatim and in order.", ""]
+    if args.session:
+        prompts = [r for r in prompts if any(r[1].startswith(prefix) for prefix in args.session)]
+    scope = f"Session {', '.join(args.session)} only. " if args.session else ""
+    out = ["# Prompt log", "", f"Exported from the raw Claude Code session logs. {scope}Prompts are verbatim and in order.", ""]
     out.append("## Part 1: prompts given to the coding tool (Claude Code)")
     out.append("")
     for i, (ts, session, text) in enumerate(prompts, 1):

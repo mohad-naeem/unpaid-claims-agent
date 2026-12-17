@@ -8,7 +8,7 @@ A small LangGraph agent that follows up on an unpaid insurance claim. It talks t
 |---|---|
 | Video: the 3 most important prompts (what I expected, what I got, what I changed) | [Loom](https://www.loom.com/share/3dd0a0ac88734c75ae16cce9dc422fa7) |
 | Working agent | This repo. The Streamlit app opens with three recorded live calls: CLM-1001 (denied) and CLM-1004 (paid, clean handoff) with the AI payer, and CLM-1002 (no response on file) in typed-reply mode |
-| Full prompt log, raw and in order | [prompt_log.md](prompt_log.md), exported unedited from the Claude Code session logs by [scripts/export_prompt_log.py](scripts/export_prompt_log.py) |
+| Full prompt log, raw and in order | [prompt_log.md](prompt_log.md): the build session's prompts, exported unedited from the Claude Code session log by [scripts/export_prompt_log.py](scripts/export_prompt_log.py) (`--session 9218053a`) |
 | The agent's system prompt | [claim_agent/prompts/agent_system_v1.txt](claim_agent/prompts/agent_system_v1.txt); the other prompts are next to it: [extract_facts_v1.txt](claim_agent/prompts/extract_facts_v1.txt), [note_writer_v1.txt](claim_agent/prompts/note_writer_v1.txt), and the simulator's [payer_rep_v1.txt](payer_sim/payer_rep_v1.txt). Langfuse names: `claims-agent-system`, `claims-extract-facts`, `claims-note-writer`, `claims-payer-simulator` |
 | One-page summary for a billing manager | [docs/billing_manager_summary.md](docs/billing_manager_summary.md) |
 | Half-page engineer handoff | [HANDOFF.md](HANDOFF.md) |
